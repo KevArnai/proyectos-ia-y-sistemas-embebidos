@@ -1,7 +1,7 @@
 /* =========================================================================
  * config.h - Configuracion central del proyecto
  * Sistema de Deteccion de Fallos en Maquinaria Industrial (DE10-Standard)
- * Grupo G03
+ * Kevin Arancibia Calderón
  *
  * Aqui se centralizan TODOS los parametros ajustables del proyecto:
  * nodos de dispositivo, puertos serie, umbrales, frecuencias de muestreo,

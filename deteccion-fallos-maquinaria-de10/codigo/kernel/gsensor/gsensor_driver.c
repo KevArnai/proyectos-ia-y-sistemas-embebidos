@@ -28,7 +28,7 @@
 #define BUF_LEN      64
 
 MODULE_LICENSE("GPL");
-MODULE_AUTHOR("Grupo G03");
+MODULE_AUTHOR("Kevin Arancibia Calderón");
 MODULE_DESCRIPTION("Driver de caracteres para el acelerometro ADXL345 (DE10-Standard)");
 
 /* Punteros virtuales compartidos con adxl345_hw.c */

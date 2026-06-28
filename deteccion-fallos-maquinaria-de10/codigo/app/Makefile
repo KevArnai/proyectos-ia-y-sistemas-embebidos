@@ -1,6 +1,6 @@
 # =========================================================================
 # Makefile - Aplicacion de usuario (multihilo)
-# Sistema de Deteccion de Fallos en Maquinaria Industrial - Grupo G03
+# Sistema de Deteccion de Fallos en Maquinaria Industrial - Kevin Arancibia Calderón
 #
 # Compilacion (en la placa o cross):
 #   make                -> compila en MODO SIMULACION (por defecto en config.h)

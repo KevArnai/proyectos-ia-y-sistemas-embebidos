@@ -30,7 +30,7 @@ int serial_open(char *serial_name, speed_t baud)
   int fd;
 
   // Open the serial port
-  // NOTA G03: O_NONBLOCK -> el write() del BLE NO bloquea aunque el USB de la
+  // NOTA: O_NONBLOCK -> el write() del BLE NO bloquea aunque el USB de la
   // placa (dwc2) no consiga enviar; asi la app nunca se cuelga (el nucleo
   // sigue limpio) y los comandos que SI pasan actualizan el movil.
   fd = open(serial_name,O_RDWR | O_NOCTTY | O_NONBLOCK);
@@ -42,7 +42,7 @@ int serial_open(char *serial_name, speed_t baud)
   //
   //G.A. (upv/ehu)  Enable RTS/CTS (hardware) flow control (CRTSCTS).
   //  newtermios.c_cflag= CBAUD | CS8 | CLOCAL | CREAD;
-  // NOTA G03: sobre el cdc-acm del RN4020 (USB-CDC), el control de flujo HW
+  // NOTA: sobre el cdc-acm del RN4020 (USB-CDC), el control de flujo HW
   // (CRTSCTS) bloquea write() indefinidamente porque CTS no se asierta bien.
   // Lo QUITAMOS; en ble.c paceamos el envio caracter a caracter, asi no se
   // bloquea el hilo ni se pierden caracteres.

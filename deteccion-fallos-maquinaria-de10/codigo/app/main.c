@@ -1,6 +1,6 @@
 /* =========================================================================
  * main.c - Sistema de Deteccion de Fallos en Maquinaria Industrial
- * Grupo G03 - Buses y Comunicaciones en Sistemas Empotrados (DE10-Standard)
+ * Kevin Arancibia Calderón - Buses y Comunicaciones en Sistemas Empotrados (DE10-Standard)
  *
  * Arquitectura multihilo (POSIX threads). Cada periferico lo gestiona UN
  * solo hilo, de modo que no hay carreras a nivel de dispositivo; solo el
@@ -196,7 +196,7 @@ int main(void)
     pthread_t t_adq, t_int, t_cfg, t_com;
 
     printf("=== Sistema de Deteccion de Fallos en Maquinaria Industrial ===\n");
-    printf("    Grupo G03 - DE10-Standard%s\n\n",
+    printf("    Kevin Arancibia Calderón - DE10-Standard%s\n\n",
            MODO_SIMULACION ? "  [MODO SIMULACION]" : "");
 
     signal(SIGINT, manejar_sigint);
