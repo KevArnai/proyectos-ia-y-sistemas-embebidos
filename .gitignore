@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Datos y modelos (no subir datasets ni pesos grandes)
+data/
+datasets/
+*.csv
+*.h5
+*.keras
+*.pt
+*.pth
+*.mp4
+*.avi
+
+# Embebido / build
+build/
+*.o
+*.ko
+*.elf
+*.X/
+
+# Sistema
+.DS_Store
+Thumbs.db
