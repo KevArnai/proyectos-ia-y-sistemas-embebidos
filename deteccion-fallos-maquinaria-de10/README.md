@@ -42,5 +42,5 @@ C · Linux embebido · módulos de kernel · I²C · multihilo POSIX · BLE / UA
 procesado de señal (RMS).
 
 ---
-*Proyecto desarrollado en equipo (Grupo G03) en el contexto de la asignatura de
-buses y comunicaciones del Máster en Sistemas Embebidos (UPV/EHU).*
+*Proyecto individual de la asignatura de buses y comunicaciones del Máster en
+Sistemas Embebidos (UPV/EHU).*

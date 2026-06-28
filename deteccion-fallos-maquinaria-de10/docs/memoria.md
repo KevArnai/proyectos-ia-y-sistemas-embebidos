@@ -5,7 +5,6 @@
 | | |
 |---|---|
 | **Autor** | Kevin Arancibia Calderón |
-| **Grupo** | G03 |
 | **Plataforma** | Terasic DE10-Standard (Cyclone V SoC: ARM Cortex-A9 + FPGA) · Linux 3.13 |
 
 ---

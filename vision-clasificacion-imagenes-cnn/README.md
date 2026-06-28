@@ -30,4 +30,4 @@ partición train/val/test, y tratamiento del **desbalanceo de clases** con
 Python · TensorFlow/Keras.
 
 ---
-*Proyecto desarrollado en equipo en el contexto de la asignatura.*
+*Proyecto individual de la asignatura de Redes Neuronales y Deep Learning.*
